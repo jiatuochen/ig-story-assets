@@ -1,0 +1,55 @@
+{
+  "canva_design_id": "DAHPnBtmrlA",
+  "generated_at": "2026-07-18T18:48:46+08:00",
+  "assets": [
+    {
+      "page": 1,
+      "filename": "01.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "7952e174f2a316f89d6c7738e51159128b0fbac001ae12c6a7f7dfc8760c8219"
+    },
+    {
+      "page": 2,
+      "filename": "02.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "b18e95cd2fc10e160c7bbf0725dc9f5ae87116a1651a0415c500e4fe80efaf7a"
+    },
+    {
+      "page": 3,
+      "filename": "03.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "9128085580b0243b7afa887ffc9455e0fb05c83becfd1a7c87ee616ced2c5b31"
+    },
+    {
+      "page": 4,
+      "filename": "04.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "825d0e19bc181cb1336baf057e08d23bbf0f2d576d8ba025493d67f11087c60d"
+    },
+    {
+      "page": 5,
+      "filename": "05.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "f82507523d5cd10a052a7c3099f979cfbfbe6c871474f02aee377d0d370fabd7"
+    },
+    {
+      "page": 6,
+      "filename": "06.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "771775e4dc790b0930a86362e1e7213ce2f73746f45741bc04f9a336c27ab89c"
+    },
+    {
+      "page": 7,
+      "filename": "07.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "13fc71f00f135c75a9f37641fd75422c439248bb0a8e6383ddeb44d242f68299"
+    }
+  ]
+}
