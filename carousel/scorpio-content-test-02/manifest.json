@@ -1,0 +1,67 @@
+{
+  "content_id": "scorpio-content-test-02-ig",
+  "account_key": "scorpio_ig",
+  "username": "scor_human.404",
+  "status": "approved_for_single_publish",
+  "publish_approval": "2026-07-19 user message: 發布",
+  "files": [
+    {
+      "name": "01.jpg",
+      "sha256": "bd22b4bf5454089c18428dfa706c5cdc5ff191e27239f05b2cfab92954c52fe6",
+      "bytes": 472490,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "02.jpg",
+      "sha256": "82a1ae2b198a90bdea4ac5fe878e75d9254c4f589594517a54c202e24670a917",
+      "bytes": 445188,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "03.jpg",
+      "sha256": "218380b35ab262aa01309e851808769ec094286d9363c3fb0707f763aa60f3b0",
+      "bytes": 445530,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "04.jpg",
+      "sha256": "68e619a0dddd21c4d6fa18870da1af9cf9c6495eeaaef2431a929b7d0b3934a6",
+      "bytes": 451013,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "05.jpg",
+      "sha256": "efbc4471957956bd3dcb587a03fc78725cdba98c811884bf132b5225d38c0fd6",
+      "bytes": 482790,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "06.jpg",
+      "sha256": "4bb7b471163829a818a74e1af3ffa0358a284e2625be370fc5c703341677129f",
+      "bytes": 460689,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "name": "07.jpg",
+      "sha256": "1efb178e3b20e7261f76e175d60c17d4cde365ea2cb889bbd17dd24ad456bac9",
+      "bytes": 471771,
+      "width": 1080,
+      "height": 1350,
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "caption_file": "caption.txt",
+  "alt_texts_file": "alt-texts.json"
+}
