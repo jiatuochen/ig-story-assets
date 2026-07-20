@@ -63,5 +63,11 @@
     }
   ],
   "caption_file": "caption.txt",
-  "alt_texts_file": "alt-texts.json"
+  "alt_texts_file": "alt-texts.json",
+  "caption_sha256": "83373dc28a5b7e92498e59127a115e65b329fed0af12e5b9969616b8e829ebf6",
+  "caption_bytes": 614,
+  "alt_texts_sha256": "c887d92aab7371123a4e22bd17284422782de843a60ec3e8856a852840fd260d",
+  "alt_texts_bytes": 998,
+  "alt_text_count": 7,
+  "authority_source": "original_publish_package_zip"
 }
