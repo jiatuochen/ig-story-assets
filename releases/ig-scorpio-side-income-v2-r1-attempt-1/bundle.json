@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "release_id": "ig-scorpio-side-income-v2-r1-attempt-1",
+  "content_id": "ig-scorpio-side-income-v2",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "a221405689631fda0d3bead350217dd6a4535a5fcf4e1748aba4d08c490f5821",
+  "source_summary": [
+    {
+      "type": "chat-creative-approval",
+      "reference": "2026-07-21 final revised seven-page preview followed by /IG發布"
+    },
+    {
+      "type": "local-content-manifest",
+      "reference": "final/ig-scorpio-side-income-v2/manifest.json",
+      "sha256": "f733a5167911065f78de83926788c40cbb71981eab382c7c19a9c536344e629a"
+    }
+  ],
+  "caption_sha256": "5192ce2eb77bc4f41a5827c7d1bae1b7ca68e685b105ee3aaa7b02368124b554",
+  "caption_bytes": 936,
+  "alt_texts_sha256": "57a217c04b21b8267f937ed3ea79b71426793ed03c66095c1eaeaad9c5aecf58",
+  "alt_texts_bytes": 1251,
+  "alt_text_count": 7,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "d2a0cdfdf439487708eacb7ca12be397810e8bd5075657462f571b2550737327",
+      "bytes": 289177,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "fb10c11105936a91163ee3e233dba951e73c611479ba62d0f470dae28e4bcfa2",
+      "bytes": 311147,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "40820ca346255271f689d802d8499741bf8cbc4ea8e386e5a9ebca011e236694",
+      "bytes": 306056,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "2853826d63eb87b301be5792b8e6f194c966734c3a7251c59d1a0a6bffa368a3",
+      "bytes": 278408,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "309c6b23e3fef21ace295cea3b64b0034bff32bf6478f34b8bcb10273aeaa868",
+      "bytes": 295487,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "e01d1dca45780ed6820e8342fb2aa97f5f8c3ac47cfc0bd7f28b6701871e23de",
+      "bytes": 302176,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "fbac2fc381763d80e0a2ca1725eb338b14c459881bd4e2e85d516d93258dd207",
+      "bytes": 322046,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_child_posts": 7,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
