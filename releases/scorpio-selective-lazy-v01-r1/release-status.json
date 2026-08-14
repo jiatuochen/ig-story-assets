@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-selective-lazy-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "88ee18ab96dedd0d5f65dcd393c7e490df60bb79c961166fe2dea0b93f51bc40",
+  "updated_at": "2026-08-14T01:51:53.167229Z"
+}
