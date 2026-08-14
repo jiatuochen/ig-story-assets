@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "release_id": "scorpio-selective-lazy-v01-r1",
+  "content_id": "scorpio-selective-lazy-ig",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "57bc5af7247b72176ef145b35b46ea267a4c62c43569c4614f6ff679fdd44f29",
+  "source_summary": [
+    {
+      "reference": "scorpio-selective-lazy-v01/content-handoff.json",
+      "sha256": "de91c4b40b2e0321b7d57b1bd659f87910de823af9a46736f51a98e00e292bf0",
+      "type": "content_handoff"
+    },
+    {
+      "type": "chairman_content_approval",
+      "reference": "2026-08-14: 定稿吧"
+    }
+  ],
+  "caption_sha256": "393aeed63df64da6204d4d0f6d9b34553386458f51ccb4f8e3b40b8ba7d9a89c",
+  "caption_bytes": 818,
+  "alt_texts_sha256": "d6e5f0bbdfacb6ebf46a659bf8e792b51f06c4b336756c576a09b58f059f859c",
+  "alt_texts_bytes": 1143,
+  "alt_text_count": 7,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "11ad8b46ca9f2f5caea66754eabcb6096290c598fab9101d1134ddace2d02616",
+      "bytes": 309700,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "09249ac2492526c5f5f3b1c1544e8f9b6b93d2fcddfe9ab6fa316bef7acd33c7",
+      "bytes": 236028,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "f8941f51aca48a6631caf160b81441ec18cb3b5d4319af03118c3fa1789ec500",
+      "bytes": 232579,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "220ef81d30b6d22e860353e16a8553a0f6574e090ce21a256bf87e67a010796d",
+      "bytes": 216962,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "33d68ec0449896d2210d5f9ced7d4891c715aab8499bea0cb60c6532c2c4b578",
+      "bytes": 258523,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "f839ffc8550b9978d618993a89ee57647801df3294c2fd571c03fc058c26629c",
+      "bytes": 414680,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "d86793298dd31a9f425d3f9bfdc9dd875191ab534ed4dfbcd2b9df6288708157",
+      "bytes": 338092,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_child_posts": 7,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
