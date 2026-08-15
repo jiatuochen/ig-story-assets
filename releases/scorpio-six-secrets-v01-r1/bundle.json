@@ -1,0 +1,113 @@
+{
+  "schema_version": 2,
+  "release_id": "scorpio-six-secrets-v01-r1",
+  "content_id": "scorpio-six-secrets-v01-ig",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "544d004cc7c7ec7459ebdf70bdb77672a735f72eca1a8b8537f03c2cc9d08daa",
+  "source_summary": [
+    {
+      "type": "chairman_approved_preview",
+      "reference": "2026-08-15-approved-nine-page-scorpio-six-secrets-preview",
+      "sha256": "d8c80c785a5977aed5a41027eb97c76690071b71309d3e5c153083e47079f2e8"
+    }
+  ],
+  "caption_sha256": "f90ded6ccd722fc62e93bdc94b18e54c201bcfc5534a2364e9886426e7a61dee",
+  "caption_bytes": 858,
+  "alt_texts_sha256": "5396efb8f92733ea388370a90d68cb0ae8c07c36a835c3528d61e97d27022d83",
+  "alt_texts_bytes": 1698,
+  "alt_text_count": 9,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "ecfe8ee4cd4abcd019fa4689e69aaf1650c83fcad4ffc196ed80252a96f4503c",
+      "bytes": 440439,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "52fa2db5c8eeb303305ae6b76d4bcb12c8c58ef95e982105188ef7a99c631688",
+      "bytes": 425868,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "38f5c7b8f66b7d11011156fbe3e256998bac29ccb566d8747843be5490e8ca73",
+      "bytes": 433534,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "15b8c1ecdf0685fbc48f82a82d4b474f240c09b90401e1bf984e8e64c3d80063",
+      "bytes": 453092,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "622b12d17184adfb02dd0797b8e3bd9f3076f1929a85db3e1697d8eeae407283",
+      "bytes": 448334,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "820ffd0cf7a1cc4907e45839276192c215f7d00c67d302cd6d51c4493adba807",
+      "bytes": 424215,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "1e522417e3f31ec09bab250e3b0de919b1cb8741511d4ed7e062005fbd54b937",
+      "bytes": 450948,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 8,
+      "path": "08.jpg",
+      "sha256": "8e1cba3d060ea0273d451590667f1707a7742b10fd46d6b2b6120e0d68557df9",
+      "bytes": 436517,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "index": 9,
+      "path": "09.jpg",
+      "sha256": "9a1bb58cace435fc869284b32c029487686e2bdb5a0ae4da02194b8197944f82",
+      "bytes": 500269,
+      "mime_type": "image/jpeg",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "max_child_posts": 9,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
