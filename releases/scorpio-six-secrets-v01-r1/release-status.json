@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-six-secrets-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "05532e7c44d4eccfcc1a773698a8156e2e0faa738228206818c5c77a72cded75",
+  "updated_at": "2026-08-15T02:44:02.164460Z"
+}
