@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-polite-distance-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "f2035ef1f563a5440016f1549c2f259e38aed84072ac2ee93cf93a7f52d633bf",
+  "updated_at": "2026-08-15T04:38:13.245880Z"
+}
