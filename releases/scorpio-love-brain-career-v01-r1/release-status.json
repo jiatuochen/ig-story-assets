@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-love-brain-career-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "9937031d1c7efe8273c75ba8cd67d7d702664cfc5c27ff93143322cb4fb2069d",
+  "updated_at": "2026-08-16T16:03:01.521961Z"
+}

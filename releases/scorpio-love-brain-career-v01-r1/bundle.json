@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "release_id": "scorpio-love-brain-career-v01-r1",
+  "content_id": "scorpio-love-brain-career-v01",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "e7c629950c14ce4fc7826bfe9e2797734095ec2de28818079db8fac5400b7e54",
+  "source_summary": [
+    {
+      "type": "content_handoff",
+      "reference": "scorpio-love-brain-career-v01/content-handoff.json",
+      "sha256": "00524752e069a4a6d6451866f569050b91c0302700332160711895c86771193c"
+    }
+  ],
+  "caption_sha256": "1014eb74315033a2b497f703760da2769c8170a7fca398dd5eb5cc35815f5028",
+  "caption_bytes": 1337,
+  "alt_texts_sha256": "de543746db26a4c417d6f66bd39cc8886f353cb631463151e15872aa3a3262e8",
+  "alt_texts_bytes": 1476,
+  "alt_text_count": 8,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "72ef93881e05c615d056fa5e729c083749a4dd04935d645d41fda843a076f408",
+      "bytes": 297514,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "5343e3c964d1232cbeff4f926cc5a72523dfa260588c10454424b1a625642521",
+      "bytes": 313807,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "7858a5d89826c05bcd892cb2fc3e8100080a3d8383831c4adc893bc237cee41c",
+      "bytes": 287456,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "9a7db4d761868c9a2da5a091e93991aa8fd30e1de695050c67c248a654242b5d",
+      "bytes": 278077,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "1b64b785800ac63db5e65321ba2e1fd2ee56579af3206981d0853ae7f5c37ba5",
+      "bytes": 312531,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "e588526f28133c4b30605a320a4f8fc6ffbc884bbd3222eddb5e1a0494f5314c",
+      "bytes": 314193,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "769f630ee3fd844db662433f9a64c083a03f557cd5d1b215b1bac9b98b367f84",
+      "bytes": 311403,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 8,
+      "path": "08.jpg",
+      "sha256": "ad53e920cbe8882f0335948da48604ff9bca2a8fa04570a04e94302b822f2676",
+      "bytes": 245882,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "max_child_posts": 8,
+    "hosting_profile": "normal_2_cycles"
+  }
+}
