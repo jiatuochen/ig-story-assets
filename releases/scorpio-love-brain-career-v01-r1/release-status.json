@@ -1,7 +1,16 @@
 {
   "release_id": "scorpio-love-brain-career-v01-r1",
-  "state": "draft",
-  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "state": "observing",
+  "next_action": "Record T+6h, T+24h and T+48h observations; never invoke this release again.",
   "bundle_sha256": "9937031d1c7efe8273c75ba8cd67d7d702664cfc5c27ff93143322cb4fb2069d",
-  "updated_at": "2026-08-16T16:03:01.521961Z"
+  "updated_at": "2026-08-16T16:17:29.500381Z",
+  "release_fingerprint": "93fc52752b7c275a64d0b1fd0ee398da471c48dbb5c9b83fe5adf8fbfb452cad",
+  "approval": {
+    "approval_id": "chairman-2026-08-17-scorpio-love-brain-career-v01-r1",
+    "approved_by": "chairman",
+    "single_invocation": true,
+    "release_fingerprint": "93fc52752b7c275a64d0b1fd0ee398da471c48dbb5c9b83fe5adf8fbfb452cad",
+    "approved_at": "2026-08-16T16:15:16.072838Z"
+  },
+  "invocation_count": 1
 }
