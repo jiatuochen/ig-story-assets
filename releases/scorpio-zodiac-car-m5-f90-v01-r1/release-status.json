@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-zodiac-car-m5-f90-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "8b1185a8ce11ebddda5ce3ad4457ab5a0f160535492330e02639feb0999554e9",
+  "updated_at": "2026-08-16T02:28:57.291684Z"
+}

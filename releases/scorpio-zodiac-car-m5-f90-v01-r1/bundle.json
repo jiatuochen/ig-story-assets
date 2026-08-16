@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "release_id": "scorpio-zodiac-car-m5-f90-v01-r1",
+  "content_id": "scorpio-zodiac-car-m5-f90-v01",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "04350e49a0cc4795e43e760b59d18d51183a2d596b8460aab2d7ea70f603f4c4",
+  "source_summary": [
+    {
+      "type": "chairman_provided_brief",
+      "reference": "2026-08-16-zodiac-car-01-scorpio-bmw-m5-f90"
+    },
+    {
+      "type": "official_fact_check",
+      "reference": "BMW Group PressClub 2017 F90 M5 and M xDrive press materials"
+    },
+    {
+      "type": "official_photo_set",
+      "reference": "BMW Group PressClub image IDs P90286895, P90286896, P90286897, P90286898, P90286900, P90286914, P90286909, P90286923"
+    },
+    {
+      "type": "edit_scope",
+      "reference": "4:5 crop, blurred photographic extension, color and readability grading; no vehicle regeneration"
+    }
+  ],
+  "caption_sha256": "59c5560e88739949cdad5ad6dfc789cfa6c2ca2c0d51cf8ecc4da580f2615f3f",
+  "caption_bytes": 1298,
+  "alt_texts_sha256": "4dc4804647a057abd673438e4479ac9d6c7407ab534b82c500e1f267d1e417a3",
+  "alt_texts_bytes": 1034,
+  "alt_text_count": 8,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "064b7731335fcc8e31995377cd7d7b07189f7ce654f7321cb48e4e1df369bf70",
+      "bytes": 239986,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "365349e722ede94e67512d1b2f325d1b16f18ac0ae1df507437a6dd752e81d4e",
+      "bytes": 340975,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "8d601c264b843db04c63444eb21ae564c138e1b178fd1411202b8d71cc81300f",
+      "bytes": 358431,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "d9034e78a2687edd0b7efc3809b75460ed835bbdd731676c53f49e4d4581c0f4",
+      "bytes": 362329,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "436341a6564a744bb78add17cda5b6a79c1b100abdac94c784a7bbbfdcb9a691",
+      "bytes": 330378,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "3bccbef439abfc90c77b47f40a5c171529c8969b8a3757c11667ecb7df2321b5",
+      "bytes": 403527,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "85e896b6c5504fbf2e2568565e03658305bc9cbbcbb0002070664ce8a4601278",
+      "bytes": 338802,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 8,
+      "path": "08.jpg",
+      "sha256": "5fa956c297801947bb17ce3152bd6bd2fc0f155ee5cfa6cace2e509aae2840f3",
+      "bytes": 327562,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "max_child_posts": 8,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
