@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-ambiguous-addiction-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "3b12bec3450d6b2849acca8fdc4074a0cbecfd12433bed97fd16852fc9930052",
+  "updated_at": "2026-08-17T01:54:01.669838Z"
+}
