@@ -1,0 +1,16 @@
+{
+  "release_id": "scorpio-ambiguous-addiction-v01-r1",
+  "state": "observing",
+  "next_action": "Record T+6h, T+24h and T+48h observations; never invoke this release again.",
+  "bundle_sha256": "3b12bec3450d6b2849acca8fdc4074a0cbecfd12433bed97fd16852fc9930052",
+  "updated_at": "2026-08-17T02:15:04.185824Z",
+  "release_fingerprint": "ae734bd4ad1638e56443abaa98976a8e5d005373e4dce80706a71972ae6e9ccd",
+  "approval": {
+    "approval_id": "chairman-2026-08-17-scorpio-ambiguous-addiction-v01-r1",
+    "approved_by": "chairman",
+    "single_invocation": true,
+    "release_fingerprint": "ae734bd4ad1638e56443abaa98976a8e5d005373e4dce80706a71972ae6e9ccd",
+    "approved_at": "2026-08-17T02:06:56.680211Z"
+  },
+  "invocation_count": 1
+}
