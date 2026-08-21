@@ -1,7 +1,16 @@
 {
   "release_id": "scorpio-insight-future-v01-r1",
-  "state": "draft",
-  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "state": "safe_blocked",
+  "next_action": "GET-only audit; a new release fingerprint and approval are required for another attempt.",
   "bundle_sha256": "be618f392b646b12c97bf6802c463b624a6cc2f019a6eb4131bd3362e0f5184b",
-  "updated_at": "2026-08-21T03:38:18.058178Z"
+  "updated_at": "2026-08-21T03:50:29.765592Z",
+  "release_fingerprint": "3a58f6e3ff2c90fc2a723d41316f03aef523bee2fa47042441c1a1df27c796fa",
+  "approval": {
+    "approval_id": "chairman-2026-08-21-scorpio-insight-future-v01-r1",
+    "approved_by": "chairman",
+    "single_invocation": true,
+    "release_fingerprint": "3a58f6e3ff2c90fc2a723d41316f03aef523bee2fa47042441c1a1df27c796fa",
+    "approved_at": "2026-08-21T03:44:55.246104Z"
+  },
+  "invocation_count": 1
 }

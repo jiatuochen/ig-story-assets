@@ -1,0 +1,55 @@
+{
+  "release_id": "scorpio-insight-future-v01-r1",
+  "technical_result": "TECH_FAIL",
+  "control_result": "CONTROL_PASS",
+  "t0": {
+    "permalink": null,
+    "permalink_http_status": null,
+    "account_match": true,
+    "media_count": null,
+    "content_match": null,
+    "queue_state": "failed",
+    "attempt_number": 1,
+    "duplicate_posts": 0,
+    "extra_invocations": 0,
+    "auto_retries": 0,
+    "invocation_count": 1,
+    "authority_gets": 3,
+    "hosting_gets": 70,
+    "meta_gets": 3,
+    "child_posts": 1,
+    "parent_posts": 0,
+    "publish_posts": 0
+  },
+  "market": {
+    "verdict": "MARKET_INCONCLUSIVE",
+    "observations": [
+      {
+        "checkpoint": "T+0",
+        "measured_at": "2026-08-21T03:50:29.762206Z",
+        "metrics": {
+          "reach": "pending",
+          "likes": "pending",
+          "comments": "pending",
+          "shares": "pending",
+          "saves": "pending",
+          "profile_visits": "pending",
+          "new_follows": "pending",
+          "keyword_seen_comments": "pending",
+          "dms": "pending",
+          "non_acquaintance_effective_interactions": "pending"
+        }
+      }
+    ]
+  },
+  "errors": [
+    {
+      "http_status": 400,
+      "error_code": 9004,
+      "error_subcode": 2207052,
+      "error_type": "META_API_ERROR",
+      "safe_message": "無法從這個 URI 擷取影音素材：<redacted-url> 。詳情請參閱開發文件的「限制」一節：<redacted-url>",
+      "fbtrace_id_sha256": "c406fe9847f60e1108d6633cd68720ea66aa87bd3e39ae59d70d97982dec1820"
+    }
+  ]
+}
