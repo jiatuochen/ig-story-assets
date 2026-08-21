@@ -1,0 +1,7 @@
+{
+  "release_id": "scorpio-insight-future-v01-r1",
+  "state": "draft",
+  "next_action": "Commit the immutable bundle, derive the release fingerprint, then request exact approval.",
+  "bundle_sha256": "be618f392b646b12c97bf6802c463b624a6cc2f019a6eb4131bd3362e0f5184b",
+  "updated_at": "2026-08-21T03:38:18.058178Z"
+}

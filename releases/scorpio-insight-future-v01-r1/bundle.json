@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "release_id": "scorpio-insight-future-v01-r1",
+  "content_id": "scorpio-insight-future-v01",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "9c11a43eed8eb564b0d488b58f8f38f64ab9293161011e17bf6de7d5056590a6",
+  "source_summary": [
+    {
+      "type": "content_handoff",
+      "reference": "scorpio-prosper-yourself-v01/content-handoff.json",
+      "sha256": "cc876a2c454f5b76be87788f42e7b77ed4c66564e0d96306520c54e6acb3c612"
+    }
+  ],
+  "caption_sha256": "24bbaed3313019c8bf721fd1df50b398827029e0b8c90b0dc176701726b1366e",
+  "caption_bytes": 562,
+  "alt_texts_sha256": "97bd8ac103e7446ba83db8836e2d6494471a52777ae38d240a3e7e376458db76",
+  "alt_texts_bytes": 1224,
+  "alt_text_count": 7,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "38763ff0e3463f79db1cf0aa91f5bbe417adc5a069284f4fed852d115d587967",
+      "bytes": 161192,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "9ffd18147b4f5d54a0831704e9a2c5191bb33094ab6cabd1ca92d91f9cfff36c",
+      "bytes": 182164,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "1ca2ad7c0bfa9cb9b8436a31e827216c1b567d87904864b1ce0a7a2c141cdf46",
+      "bytes": 170309,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "1d5a659446014b4db27bbe6316bf28d9b54265166930191ad94aa9f2d66281ec",
+      "bytes": 183605,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "03d8bc507a3726aaca03c64edd7d27804b10e81ea11c9db538c1f2fa4183eb10",
+      "bytes": 182643,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "0797a2f554880b4ef2313e27b3a34332054fbcdc8fd4d5362924314c59d05ea6",
+      "bytes": 214744,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "a5f6b5ba7c0f223f05efbc925bb270caa75d39ea6e5bd91d867b01db5e7e2ecb",
+      "bytes": 189043,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_child_posts": 7,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
