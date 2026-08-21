@@ -1,0 +1,46 @@
+{
+  "release_id": "scorpio-love-brain-career-v01-r1",
+  "technical_result": "TECH_PASS",
+  "control_result": "CONTROL_PASS",
+  "t0": {
+    "permalink": "https://www.instagram.com/p/DcG33ayk-e6/",
+    "permalink_http_status": 200,
+    "account_match": true,
+    "media_count": 8,
+    "content_match": true,
+    "queue_state": "published",
+    "attempt_number": 1,
+    "duplicate_posts": 0,
+    "extra_invocations": 0,
+    "auto_retries": 0,
+    "invocation_count": 1,
+    "authority_gets": 3,
+    "hosting_gets": 32,
+    "meta_gets": 16,
+    "child_posts": 8,
+    "parent_posts": 1,
+    "publish_posts": 1
+  },
+  "market": {
+    "verdict": "MARKET_INCONCLUSIVE",
+    "observations": [
+      {
+        "checkpoint": "T+0",
+        "measured_at": "2026-08-16T16:17:29.495007Z",
+        "metrics": {
+          "reach": "pending",
+          "likes": "pending",
+          "comments": "pending",
+          "shares": "pending",
+          "saves": "pending",
+          "profile_visits": "pending",
+          "new_follows": "pending",
+          "keyword_seen_comments": "pending",
+          "dms": "pending",
+          "non_acquaintance_effective_interactions": "pending"
+        }
+      }
+    ]
+  },
+  "errors": []
+}
