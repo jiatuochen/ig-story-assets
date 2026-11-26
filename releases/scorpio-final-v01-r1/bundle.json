@@ -90,6 +90,6 @@
     "max_parent_posts": 1,
     "max_publish_posts": 1,
     "max_child_posts": 7,
-    "hosting_profile": "normal_2_cycles"
+    "hosting_profile": "elevated_5_cycles"
   }
 }
