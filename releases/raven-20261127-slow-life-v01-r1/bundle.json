@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "release_id": "raven-20261127-slow-life-v01-r1",
+  "content_id": "raven-20261127-slow-life-v01-ig",
+  "account_key": "scorpio_ig",
+  "attempt_number": 1,
+  "content_fingerprint": "f32dc22392bf2744cb5e496d17da2a1bedd628fa703209e29685be296a900dee",
+  "source_summary": [
+    {
+      "type": "owner_reviewed_zip",
+      "reference": "raven-20261127-release-draft.zip",
+      "sha256": "6a80ee4d69816985519bb9864ca4cbe7993361ce8465926998a8c0f29f15debe"
+    }
+  ],
+  "caption_sha256": "c64066b0fb65650aad66cc60cbdda93ecd426ca352900cb35eeadb1d6c35c898",
+  "caption_bytes": 318,
+  "alt_texts_sha256": "db1341a9bfc86e51d6166d93903da6d1543f1a423ff51293689b7257bc417a63",
+  "alt_texts_bytes": 953,
+  "alt_text_count": 7,
+  "media": [
+    {
+      "index": 1,
+      "path": "01.jpg",
+      "sha256": "b768914a9f04fd83477f1bc3763d105ec1a54293b33f045106c841e02050166f",
+      "bytes": 428430,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 2,
+      "path": "02.jpg",
+      "sha256": "a9ca1eee6280b9494b7971bc1d1073001618e88e01ab3d3993d93eb0c18c0198",
+      "bytes": 469951,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 3,
+      "path": "03.jpg",
+      "sha256": "6adfdbc49eace412833530c81e79e58859bd938827d87fe8f82fd807ccf7f369",
+      "bytes": 415714,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 4,
+      "path": "04.jpg",
+      "sha256": "c59f4a8b1b7cf71f0870c6f5c2ca6e0963d04a229d1991712223f580327e81ce",
+      "bytes": 398344,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 5,
+      "path": "05.jpg",
+      "sha256": "15ead231da9531262bae13c5a7b7a45a1611d242e51d9f487bd471b61937a98c",
+      "bytes": 419462,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 6,
+      "path": "06.jpg",
+      "sha256": "499608ef3ad7f6b4d4fcc3dbc09779e9825d90c153069975497f70c74ea98848",
+      "bytes": 485284,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "index": 7,
+      "path": "07.jpg",
+      "sha256": "b200627362d6a903842e19cae774b374c937f2607ac40442564e8d2c056975e7",
+      "bytes": 594826,
+      "mime_type": "image/jpeg",
+      "width": 1080,
+      "height": 1350
+    }
+  ],
+  "release_policy": {
+    "platform": "instagram",
+    "format": "carousel",
+    "single_invocation": true,
+    "no_auto_retry": true,
+    "max_parent_posts": 1,
+    "max_publish_posts": 1,
+    "max_child_posts": 7,
+    "hosting_profile": "elevated_5_cycles"
+  }
+}
